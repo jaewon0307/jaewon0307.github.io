@@ -127,13 +127,21 @@ section {
     margin: 0;
 }
 
-.roles {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 1.2rem 2rem;
+.research-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.research-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.research-item small {
+    white-space: nowrap;
 }
 
 strong {
@@ -147,10 +155,6 @@ footer {
 }
 
 @media (max-width: 620px) {
-    .roles {
-        grid-template-columns: 1fr;
-    }
-
     nav {
         justify-content: flex-start;
         gap: 16px;
@@ -163,6 +167,11 @@ footer {
 
     .news {
         column-gap: .8rem;
+    }
+
+    .research-item {
+        flex-direction: column;
+        gap: 2px;
     }
 
     h1 {
@@ -188,7 +197,7 @@ footer {
     <!-- Biography -->
     <section id="bio" aria-labelledby="name">
         <img
-            src="https://github.com/jaewon0307.png?size=300"
+            src="./profile.png"
             width="145"
             height="145"
             alt="Jaewon Jung"
@@ -264,36 +273,35 @@ footer {
     <section id="experience">
         <h2>Research Experience</h2>
 
-        <ul class="roles">
-            <li>
-                <strong>Research Member</strong><br>
-                Yonsei AI<br>
-                <small>Jan 2026 – Present</small>
-            </li>
+        <div class="research-list">
 
-            <li>
-                <strong>Undergraduate Research Intern</strong><br>
-                Machine and Language Learning Lab (ML3),
-                Yonsei University<br>
-                <small>Dec 2025 – Present</small><br>
-                Advisor: Prof. Jaehyung Kim
-            </li>
+            <div class="research-item">
+                <div>
+                    <strong>
+                        Machine and Language Learning Lab (ML3)
+                    </strong><br>
+                    Yonsei University
+                </div>
+                <small>Dec 2025 – Present</small>
+            </div>
 
-            <li>
-                <strong>Visiting Researcher</strong><br>
-                Dutt Research Group, Donald Bren School of
-                Information and Computer Sciences, UC Irvine<br>
-                <small>Jun 2026 – Sep 2026</small><br>
-                Advisor: Prof. Nikil Dutt
-            </li>
+            <div class="research-item">
+                <div>
+                    <strong>Dutt Research Group</strong><br>
+                    University of California, Irvine
+                </div>
+                <small>Jun 2026 – Sep 2026</small>
+            </div>
 
-            <li>
-                <strong>Undergraduate Research Intern</strong><br>
-                Medisys Lab, Yonsei University<br>
-                <small>Jun 2025 – Nov 2025</small><br>
-                Advisor: Prof. Jongduk Baek
-            </li>
-        </ul>
+            <div class="research-item">
+                <div>
+                    <strong>Medisys Lab</strong><br>
+                    Yonsei University
+                </div>
+                <small>Jun 2025 – Nov 2025</small>
+            </div>
+
+        </div>
     </section>
 
     <!-- Education -->
