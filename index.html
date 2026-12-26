@@ -1,28 +1,309 @@
+
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Jaewon Jung</title><meta name="description" content="Jaewon Jung, undergraduate at Yonsei University and research intern at ML3.">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>Jaewon Jung</title>
+<meta name="description" content="Jaewon Jung, undergraduate at Yonsei University and research intern at ML3.">
+
 <link rel="canonical" href="https://jaewon0307.github.io/">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&amp;display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
 <style>
-*{box-sizing:border-box}body{margin:0;color:#20242b;background:white;font:300 1rem/1.6 Roboto,Arial,sans-serif}main,nav,footer{width:min(100% - 40px,850px);margin:auto}nav{display:flex;justify-content:flex-end;gap:24px;padding:15px 0}header{border-bottom:1px solid #dce2e8}a{color:#215890;text-decoration:none}a:hover,a:focus-visible{text-decoration:underline}nav a{color:#28394c;font-weight:400}h1{font-size:2.5rem;font-weight:300;letter-spacing:-.035em;margin:0 0 .35em}h2{font-size:1.85rem;line-height:1.25;margin:0 0 .6em}p{margin:.65em 0}section{padding:24px 0;border-bottom:1px solid #e3e7ec}#bio{padding:40px 0 25px;display:flow-root}#bio img{width:clamp(90px,18vw,145px);height:auto;border-radius:12px;float:right;margin:4px 0 14px 28px}.profiles{display:flex;gap:18px;font-weight:500;margin-top:18px}.news{margin:0;display:grid;grid-template-columns:max-content 1fr;gap:.4rem 1.4rem}.news dt,small{font-weight:400;color:#515e6c}.news dd{margin:0}.roles{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:1.2rem 2rem}strong{font-weight:500}.work{display:flex;gap:20px;align-items:center}.work canvas{width:105px;height:70px}.work h3{margin:0;font-size:1.04rem}.work p{margin:0}footer{padding:20px 0 36px;color:#525e69;font-size:.9rem}@media(max-width:620px){.roles{grid-template-columns:1fr}nav{justify-content:flex-start;gap:16px;flex-wrap:wrap}#bio img{margin-left:12px}.news{column-gap:.8rem}h1{font-size:2.15rem}}
-</style></head><body><header><nav aria-label="Sections"><a href="#bio">About</a><a href="#news">News</a><a href="#experience">Experience</a><a href="#education">Education</a></nav></header>
-<main><section id="bio" aria-labelledby="name"><img src="https://github.com/jaewon0307.png?size=300" width="145" height="145" alt=""><h1 id="name">Jaewon Jung</h1>
-<p>Hi! I’m an undergraduate at Yonsei University, majoring in Artificial Intelligence with a second major in Applied Statistics. I’m a research intern in the <a href="https://ml3.yonsei.ac.kr/">Machine and Language Learning Lab (ML3)</a>, where I’m advised by <a href="https://sites.google.com/view/jaehyungkim">Prof. Jaehyung Kim</a>.</p>
-<p>I’m interested in large language model (LLM) alignment. In particular, I’m curious about how we can tell whether a model has understood what a person meant, especially when their request leaves room for interpretation.</p>
-<div class="profiles"><a href="https://github.com/jaewon0307">GitHub</a><a href="https://www.linkedin.com/in/jaewon-jung-b3a200427/">LinkedIn</a></div></section>
-<section id="news"><h2>News</h2><dl class="news"><dt>Jun 2026</dt><dd>I joined the Dutt Research Group at UC Irvine for a summer research visit.</dd><dt>Jan 2026</dt><dd>I joined Yonsei AI as a research member.</dd><dt>Dec 2025</dt><dd>I started my research internship at ML3.</dd></dl></section>
-<section id="experience"><h2>Research Experience</h2><ul class="roles"><li><strong>Research Member</strong><br>Yonsei AI<br><small>Jan 2026 – Present</small></li>
-<li><strong>Undergraduate Research Intern</strong><br>Machine and Language Learning Lab (ML3), Yonsei University<br><small>Dec 2025 – Present</small><br>Advisor: Prof. Jaehyung Kim</li>
-<li><strong>Visiting Researcher</strong><br>Dutt Research Group, Donald Bren School of Information and Computer Sciences, UC Irvine<br><small>Jun 2026 – Sep 2026</small><br>Advisor: Prof. Nikil Dutt</li>
-<li><strong>Undergraduate Research Intern</strong><br>Medisys Lab, Yonsei University<br><small>Jun 2025 – Nov 2025</small><br>Advisor: Prof. Jongduk Baek</li></ul></section>
-<section id="education"><h2>Education</h2><strong>Yonsei University</strong><br>Artificial Intelligence (major) and Applied Statistics (second major)<br><small>Mar 2024 – Feb 2028 (expected)</small></section>
-<section id="projects"><h2>Projects</h2><div class="work"><canvas width="600" height="400" role="img" aria-label="Contours of a simulated landscape"></canvas><div><h3>Contour Study</h3><p>A drawing of an imaginary landscape. Each curve connects points at the same elevation.</p></div></div></section></main>
-<footer>Jaewon Jung</footer><script>
-const canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d');
-ctx.fillStyle='#e1e9da';ctx.fillRect(0,0,600,400);
-ctx.strokeStyle='#c3d1c0';ctx.lineWidth=.7;
-for(let x=0;x<600;x+=30){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,400);ctx.stroke()}
-for(let y=0;y<400;y+=30){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(600,y);ctx.stroke()}
-function elevation(x,y){return Math.sin(x/111+y/100)+.9*Math.cos(y/76-x/155)+.42*Math.sin(x/61+y/84)+.16*Math.cos(x/31-y/57)}
-for(let level=-2.7;level<2.7;level+=.105){ctx.beginPath();for(let y=0;y<400;y+=5){for(let x=0;x<600;x+=5){const pts=[[x,y],[x+5,y],[x+5,y+5],[x,y+5]],edges=[];for(let i=0;i<4;i++){const a=pts[i],b=pts[(i+1)%4],u=elevation(...a),v=elevation(...b);if((u<level)!=(v<level)){const t=(level-u)/(v-u);edges.push([a[0]+t*(b[0]-a[0]),a[1]+t*(b[1]-a[1])])}}for(let i=1;i<edges.length;i+=2){ctx.moveTo(...edges[i-1]);ctx.lineTo(...edges[i])}}}ctx.strokeStyle='#52775e';ctx.lineWidth=1.2;ctx.stroke()}
-</script></body></html>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    color: #20242b;
+    background: white;
+    font: 300 1rem/1.6 Roboto, Arial, sans-serif;
+}
+
+main, nav, footer {
+    width: min(100% - 40px, 850px);
+    margin: auto;
+}
+
+nav {
+    display: flex;
+    justify-content: flex-end;
+    gap: 24px;
+    padding: 15px 0;
+}
+
+header {
+    border-bottom: 1px solid #dce2e8;
+}
+
+a {
+    color: #215890;
+    text-decoration: none;
+}
+
+a:hover, a:focus-visible {
+    text-decoration: underline;
+}
+
+nav a {
+    color: #28394c;
+    font-weight: 400;
+}
+
+h1 {
+    font-size: 2.5rem;
+    font-weight: 300;
+    letter-spacing: -.035em;
+    margin: 0 0 .35em;
+}
+
+h2 {
+    font-size: 1.85rem;
+    line-height: 1.25;
+    margin: 0 0 .6em;
+}
+
+p {
+    margin: .65em 0;
+}
+
+section {
+    padding: 24px 0;
+    border-bottom: 1px solid #e3e7ec;
+}
+
+#bio {
+    padding: 40px 0 25px;
+    display: flow-root;
+}
+
+#bio img {
+    width: clamp(90px, 18vw, 145px);
+    height: auto;
+    border-radius: 12px;
+    float: right;
+    margin: 4px 0 14px 28px;
+}
+
+.profiles {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 18px;
+}
+
+.profiles a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.45rem;
+    color: #28394c;
+    transition: color .15s ease;
+}
+
+.profiles a:hover,
+.profiles a:focus-visible {
+    color: #215890;
+    text-decoration: none;
+}
+
+.news {
+    margin: 0;
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: .4rem 1.4rem;
+}
+
+.news dt, small {
+    font-weight: 400;
+    color: #515e6c;
+}
+
+.news dd {
+    margin: 0;
+}
+
+.roles {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.2rem 2rem;
+}
+
+strong {
+    font-weight: 500;
+}
+
+footer {
+    padding: 20px 0 36px;
+    color: #525e69;
+    font-size: .9rem;
+}
+
+@media (max-width: 620px) {
+    .roles {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        justify-content: flex-start;
+        gap: 16px;
+        flex-wrap: wrap;
+    }
+
+    #bio img {
+        margin-left: 12px;
+    }
+
+    .news {
+        column-gap: .8rem;
+    }
+
+    h1 {
+        font-size: 2.15rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <nav aria-label="Sections">
+        <a href="#bio">About</a>
+        <a href="#news">News</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+    </nav>
+</header>
+
+<main>
+
+    <section id="bio" aria-labelledby="name">
+        <img
+            src="https://github.com/jaewon0307.png?size=300"
+            width="145"
+            height="145"
+            alt="Jaewon Jung"
+        >
+
+        <h1 id="name">Jaewon Jung</h1>
+
+        <p>
+            Hi! I’m an undergraduate at Yonsei University,
+            double majoring in Artificial Intelligence and
+            Applied Statistics. I’m a research intern in the
+            <a href="https://ml3.yonsei.ac.kr/">
+                Machine and Language Learning Lab (ML3)
+            </a>,
+            where I’m advised by
+            <a href="https://sites.google.com/view/jaehyungkim">
+                Prof. Jaehyung Kim
+            </a>.
+        </p>
+
+        <p>
+            My research interests lie in large language models (LLMs),
+            with a particular focus on alignment, reasoning, and
+            optimization. I am especially interested in developing
+            principled algorithms to improve model learning and inference.
+        </p>
+
+        <div class="profiles">
+            <a href="https://github.com/jaewon0307"
+               aria-label="GitHub"
+               title="GitHub">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+            </a>
+
+            <a href="https://www.linkedin.com/in/jaewon-jung-b3a200427/"
+               aria-label="LinkedIn"
+               title="LinkedIn">
+                <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+            </a>
+
+            <a href="mailto:betty9384@yonsei.ac.kr"
+               aria-label="Email: betty9384@yonsei.ac.kr"
+               title="betty9384@yonsei.ac.kr">
+                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+            </a>
+        </div>
+    </section>
+
+    <section id="news">
+        <h2>News</h2>
+
+        <dl class="news">
+            <dt>Jun 2026</dt>
+            <dd>
+                I joined the Dutt Research Group at UC Irvine
+                for a summer research visit.
+            </dd>
+
+            <dt>Jan 2026</dt>
+            <dd>
+                I joined Yonsei AI as a research member.
+            </dd>
+
+            <dt>Dec 2025</dt>
+            <dd>
+                I started my research internship at ML3.
+            </dd>
+        </dl>
+    </section>
+
+    <section id="experience">
+        <h2>Research Experience</h2>
+
+        <ul class="roles">
+            <li>
+                <strong>Research Member</strong><br>
+                Yonsei AI<br>
+                <small>Jan 2026 – Present</small>
+            </li>
+
+            <li>
+                <strong>Undergraduate Research Intern</strong><br>
+                Machine and Language Learning Lab (ML3),
+                Yonsei University<br>
+                <small>Dec 2025 – Present</small><br>
+                Advisor: Prof. Jaehyung Kim
+            </li>
+
+            <li>
+                <strong>Visiting Researcher</strong><br>
+                Dutt Research Group, Donald Bren School of
+                Information and Computer Sciences, UC Irvine<br>
+                <small>Jun 2026 – Sep 2026</small><br>
+                Advisor: Prof. Nikil Dutt
+            </li>
+
+            <li>
+                <strong>Undergraduate Research Intern</strong><br>
+                Medisys Lab, Yonsei University<br>
+                <small>Jun 2025 – Nov 2025</small><br>
+                Advisor: Prof. Jongduk Baek
+            </li>
+        </ul>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+
+        <strong>Yonsei University</strong><br>
+        Double Major in Artificial Intelligence and Applied Statistics<br>
+        <small>Mar 2024 – Feb 2028 (expected)</small>
+    </section>
+
+</main>
+
+<footer>Jaewon Jung</footer>
+
+</body>
+</html>
