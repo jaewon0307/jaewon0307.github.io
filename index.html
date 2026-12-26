@@ -76,19 +76,29 @@ section {
     border-bottom: 1px solid #e3e7ec;
 }
 
+/* Biography layout */
 #bio {
     padding: 40px 0 25px;
-    display: flow-root;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.bio-content {
+    flex: 1;
+    min-width: 0;
 }
 
 #bio img {
-    width: clamp(90px, 18vw, 145px);
+    width: clamp(90px, 18vw, 160px);
     height: auto;
     border-radius: 12px;
-    float: right;
-    margin: 4px 0 14px 28px;
+    flex-shrink: 0;
+    order: 2;
+    margin: 0;
 }
 
+/* Social links */
 .profiles {
     display: flex;
     align-items: center;
@@ -111,6 +121,7 @@ section {
     text-decoration: none;
 }
 
+/* News */
 .news {
     margin: 0;
     display: grid;
@@ -127,6 +138,7 @@ section {
     margin: 0;
 }
 
+/* Research, Education, and Awards */
 .research-list {
     display: flex;
     flex-direction: column;
@@ -144,12 +156,10 @@ section {
     white-space: nowrap;
 }
 
-/* Smaller text for affiliation and degree details */
 .research-item > div {
     font-size: .9rem;
 }
 
-/* Keep bold item names at their original size */
 .research-item strong {
     font-size: 1rem;
     font-weight: 500;
@@ -165,6 +175,7 @@ footer {
     font-size: .9rem;
 }
 
+/* Mobile layout */
 @media (max-width: 620px) {
     nav {
         justify-content: flex-start;
@@ -172,8 +183,14 @@ footer {
         flex-wrap: wrap;
     }
 
+    #bio {
+        gap: 16px;
+        align-items: flex-start;
+    }
+
     #bio img {
-        margin-left: 12px;
+        width: 90px;
+        margin-top: 8px;
     }
 
     .news {
@@ -206,49 +223,52 @@ footer {
 
     <!-- Biography -->
     <section id="bio" aria-labelledby="name">
+
         <img
             src="./profile.png"
-            width="145"
-            height="145"
             alt="Jaewon Jung"
         >
 
-        <h1 id="name">Jaewon Jung</h1>
+        <div class="bio-content">
 
-        <p>
-            Hi! I’m an undergraduate student at Yonsei University,
-            majoring in Artificial Intelligence with a double major
-            in Applied Statistics. I’m a research intern in the
-            <a href="https://ml3.yonsei.ac.kr/">Machine and Language Learning Lab (ML3)</a>,
-            advised by
-            <a href="https://sites.google.com/view/jaehyungkim">Prof. Jaehyung Kim</a>.
-        </p>
+            <h1 id="name">Jaewon Jung</h1>
 
-        <p>
-            My research interests lie in large language models (LLMs),
-            with a particular focus on alignment, reasoning, and
-            optimization. I am especially interested in developing
-            mathematically grounded algorithms for learning and inference.
-        </p>
+            <p>
+                Hi! I’m an undergraduate student at Yonsei University,
+                majoring in Artificial Intelligence with a double major
+                in Applied Statistics. I’m a research intern in the
+                <a href="https://ml3.yonsei.ac.kr/">Machine and Language Learning Lab (ML3)</a>,
+                advised by
+                <a href="https://sites.google.com/view/jaehyungkim">Prof. Jaehyung Kim</a>.
+            </p>
 
-        <div class="profiles">
-            <a href="https://github.com/jaewon0307"
-               aria-label="GitHub"
-               title="GitHub">
-                <i class="fa-brands fa-github" aria-hidden="true"></i>
-            </a>
+            <p>
+                My research interests lie in large language models (LLMs),
+                with a particular focus on alignment, reasoning, and
+                optimization. I am especially interested in developing
+                mathematically grounded algorithms for learning and inference.
+            </p>
 
-            <a href="https://www.linkedin.com/in/jaewon-jung-b3a200427/"
-               aria-label="LinkedIn"
-               title="LinkedIn">
-                <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
-            </a>
+            <div class="profiles">
+                <a href="https://github.com/jaewon0307"
+                   aria-label="GitHub"
+                   title="GitHub">
+                    <i class="fa-brands fa-github" aria-hidden="true"></i>
+                </a>
 
-            <a href="mailto:betty9384@yonsei.ac.kr"
-               aria-label="Email: betty9384@yonsei.ac.kr"
-               title="betty9384@yonsei.ac.kr">
-                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
-            </a>
+                <a href="https://www.linkedin.com/in/jaewon-jung-b3a200427/"
+                   aria-label="LinkedIn"
+                   title="LinkedIn">
+                    <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                </a>
+
+                <a href="mailto:betty9384@yonsei.ac.kr"
+                   aria-label="Email: betty9384@yonsei.ac.kr"
+                   title="betty9384@yonsei.ac.kr">
+                    <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                </a>
+            </div>
+
         </div>
     </section>
 
