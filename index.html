@@ -209,6 +209,16 @@ footer { width: 100%; background: #22262b; color: #f4f4f4; padding: 1rem; text-a
   #bio h1 { font-size: clamp(2rem, 8vw, 2.6rem); }
   .portrait { width: 48%; max-width: 215px; margin-left: 1rem; }
 }
+footer a { color: inherit; text-decoration: underline; }
+@media (min-width: 621px) {
+  #bio { display: grid; grid-template-columns: minmax(0,1fr) 160px; gap: 0 28px; }
+  #bio h1, #bio p { grid-column: 1; }
+  #bio h1 { grid-row: 1; }
+  #bio .portrait { display: contents; }
+  #bio .portrait img { grid-area: 1 / 2 / 5 / 3; align-self: center; border-radius: 12px; box-shadow: none; }
+  #bio .profiles { grid-area: 4 / 1; justify-content: flex-start; gap: 20px; margin-top: 18px; }
+  #bio .profiles a { min-width: 0; min-height: 0; }
+}
 </style>
 </head>
 
@@ -377,7 +387,7 @@ footer { width: 100%; background: #22262b; color: #f4f4f4; padding: 1rem; text-a
 
 </main>
 
-<footer>© 2026 Jaewon Jung. Hosted on GitHub Pages.</footer>
+<footer>Design inspired by <a href="https://github.com/alshedivat/al-folio">al-folio</a> · © 2025 Maruan Al-Shedivat · <a href="https://github.com/alshedivat/al-folio/blob/main/LICENSE">MIT License</a></footer>
 
 </body>
 </html>
