@@ -197,6 +197,18 @@ footer {
   .research-item + .research-item { padding-top: .85rem; border-top: 1px solid #edf0f4; }
   .research-item small { white-space: normal; }
 }
+/* Portrait and contact links share a column beside the introduction. */
+#bio { display: flow-root; }
+#bio h1 { margin: 0 0 .5em; }
+.portrait { float: right; width: min(32%, 210px); margin: 0 0 .6rem 1.5rem; }
+#bio .portrait img { display: block; width: 100%; height: auto; border-radius: 6px; margin: 0; box-shadow: 0 2px 10px #20242b24; }
+.portrait .profiles { justify-content: space-between; gap: 0; margin-top: .4rem; }
+.portrait .profiles a { min-width: 40px; min-height: 44px; }
+footer { width: 100%; background: #22262b; color: #f4f4f4; padding: 1rem; text-align: center; }
+@media (max-width: 620px) {
+  #bio h1 { font-size: clamp(2rem, 8vw, 2.6rem); }
+  .portrait { width: 48%; max-width: 215px; margin-left: 1rem; }
+}
 </style>
 </head>
 
@@ -214,32 +226,12 @@ footer {
 
     <!-- Biography -->
     <section id="bio" aria-labelledby="name">
-
-        <img
+        <h1 id="name">Jaewon Jung</h1>
+        <div class="portrait">
+            <img
             src="./profile.png"
             alt="Jaewon Jung"
         >
-
-        <div class="bio-content">
-
-            <h1 id="name">Jaewon Jung</h1>
-
-            <p>
-                Hi! I’m an undergraduate student at Yonsei University,
-                majoring in Artificial Intelligence with a double major
-                in Applied Statistics. I’m a research intern in the
-                <a href="https://ml3.yonsei.ac.kr/">Machine and Language Learning Lab (ML3)</a>,
-                advised by
-                <a href="https://sites.google.com/view/jaehyungkim">Prof. Jaehyung Kim</a>.
-            </p>
-
-            <p>
-                My research interests lie in large language models (LLMs),
-                with a particular focus on alignment, reasoning, and
-                optimization. I am especially interested in developing
-                mathematically grounded algorithms for learning and inference.
-            </p>
-
             <div class="profiles">
                 <a href="https://github.com/jaewon0307"
                    aria-label="GitHub"
@@ -259,8 +251,21 @@ footer {
                     <i class="fa-solid fa-envelope" aria-hidden="true"></i>
                 </a>
             </div>
-
         </div>
+        <p>
+                Hi! I’m an undergraduate student at Yonsei University,
+                majoring in Artificial Intelligence with a double major
+                in Applied Statistics. I’m a research intern in the
+                <a href="https://ml3.yonsei.ac.kr/">Machine and Language Learning Lab (ML3)</a>,
+                advised by
+                <a href="https://sites.google.com/view/jaehyungkim">Prof. Jaehyung Kim</a>.
+            </p>
+        <p>
+                My research interests lie in large language models (LLMs),
+                with a particular focus on alignment, reasoning, and
+                optimization. I am especially interested in developing
+                mathematically grounded algorithms for learning and inference.
+            </p>
     </section>
 
     <!-- News -->
@@ -372,7 +377,7 @@ footer {
 
 </main>
 
-<footer>Jaewon Jung</footer>
+<footer>© 2026 Jaewon Jung. Hosted on GitHub Pages.</footer>
 
 </body>
 </html>
