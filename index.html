@@ -24,7 +24,7 @@ body {
     font: 300 1rem/1.6 Roboto, Arial, sans-serif;
 }
 
-main, nav, footer {
+main, nav {
     width: min(100% - 40px, 850px);
     margin: auto;
 }
@@ -169,16 +169,10 @@ strong {
     font-weight: 500;
 }
 
-footer {
-    padding: 20px 0 36px;
-    color: #525e69;
-    font-size: .9rem;
-}
-
 /* Mobile layout */
 @media (max-width: 620px) {
   body { font-weight: 400; line-height: 1.58; }
-  main, nav, footer { width: min(100% - 2.25rem, 34rem); }
+  main, nav { width: min(100% - 2.25rem, 34rem); }
   nav { justify-content: flex-start; flex-wrap: wrap; gap: 1.4rem; padding: .2rem 0; }
   nav a, .profiles a { display: inline-flex; align-items: center; min-height: 44px; }
   #bio { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; gap: 0; padding: 1.8rem 0 1rem; }
@@ -197,6 +191,7 @@ footer {
   .research-item + .research-item { padding-top: .85rem; border-top: 1px solid #edf0f4; }
   .research-item small { white-space: normal; }
 }
+
 /* Portrait and contact links share a column beside the introduction. */
 #bio { display: flow-root; }
 #bio h1 { margin: 0 0 .5em; }
@@ -204,12 +199,12 @@ footer {
 #bio .portrait img { display: block; width: 100%; height: auto; border-radius: 6px; margin: 0; box-shadow: 0 2px 10px #20242b24; }
 .portrait .profiles { justify-content: space-between; gap: 0; margin-top: .4rem; }
 .portrait .profiles a { min-width: 40px; min-height: 44px; }
-footer { width: 100%; background: #22262b; color: #f4f4f4; padding: 1rem; text-align: center; }
+
 @media (max-width: 620px) {
   #bio h1 { font-size: clamp(2rem, 8vw, 2.6rem); }
   .portrait { width: 48%; max-width: 215px; margin-left: 1rem; }
 }
-footer a { color: inherit; text-decoration: underline; }
+
 @media (min-width: 621px) {
   #bio { display: grid; grid-template-columns: minmax(0,1fr) 160px; gap: 0 28px; }
   #bio h1, #bio p { grid-column: 1; }
@@ -239,9 +234,9 @@ footer a { color: inherit; text-decoration: underline; }
         <h1 id="name">Jaewon Jung</h1>
         <div class="portrait">
             <img
-            src="./profile.png"
-            alt="Jaewon Jung"
-        >
+                src="./profile.png"
+                alt="Jaewon Jung"
+            >
             <div class="profiles">
                 <a href="https://github.com/jaewon0307"
                    aria-label="GitHub"
@@ -269,13 +264,13 @@ footer a { color: inherit; text-decoration: underline; }
                 <a href="https://ml3.yonsei.ac.kr/">Machine and Language Learning Lab (ML3)</a>,
                 advised by
                 <a href="https://sites.google.com/view/jaehyungkim">Prof. Jaehyung Kim</a>.
-            </p>
+        </p>
         <p>
                 My research interests lie in large language models (LLMs),
                 with a particular focus on alignment, reasoning, and
                 optimization. I am especially interested in developing
                 mathematically grounded algorithms for learning and inference.
-            </p>
+        </p>
     </section>
 
     <!-- News -->
@@ -386,8 +381,6 @@ footer a { color: inherit; text-decoration: underline; }
     </section>
 
 </main>
-
-
 
 </body>
 </html>
